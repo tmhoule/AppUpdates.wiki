@@ -1,0 +1,1 @@
+Welcome to AppUpdates.  This tool works with your Casper Pro server (though you could modify it to work without a JSS) to provide updates to workstations.  Updates are offered to users, then applied once a due date hits.  

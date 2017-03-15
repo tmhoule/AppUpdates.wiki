@@ -10,7 +10,7 @@ Fields for Casper Pro JSS updates
 * Note - OPTIONAL - ignored field for your personal notes.
 
 Fields for Apple Software Updates
-Apple updates listed through softwareupdate are due at 11:30pm of the day after they were first seen by the computer.  If you would like an update due at a different time, Create an entry with the exact name of the update (run 'softwareupdate -l') with a source of 'Apple' and a DueDate in Apple Date format
+Apple updates listed through softwareupdate are due at 11:30pm of the day after they were first seen by the computer.  If you would like an update due at a different time, Create an entry with the exact name of the update (run 'softwareupdate -l') with a source of 'Apple' and a DueDate in Apple Date format.  This is useful if there is a security update you'd like on your machines immediately.  
 
 Adobe Remote Update Manager 
 Adobe updates listed through RemoteUpdateManager are due at 11:30pm of the day after they were first seen by the computer.  If you would like an update due at a different time, Create an entry with the exact name of the update (run 'RemoteUpdateManager --action=list') with a source of 'Adobe' and a DueDate in Apple Date format

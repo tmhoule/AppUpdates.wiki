@@ -7,3 +7,5 @@ You may also want to enable 'end user mode' if distributing bitbar to your users
 `defaults write /Library/Preferences/com.matryer.BitBar.plist userConfigDisabled -bool TRUE`
 
 Also, unpatched applications are listed in BitBar. 
+
+	![alt tag](https://github.com/tmhoule/AppUpdates/raw/master/ReadMeImages/MenuBar.png)

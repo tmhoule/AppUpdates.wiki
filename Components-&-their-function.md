@@ -1,6 +1,6 @@
 This page contains technical details, generally not required to use the software, describing each component and its function.
 
-###Components:
+### Components:
 **ScanForUpdates.sh**: This script runs via the Casper management server on each workstation.  It downloads the config file named in parameter 4 from the URL (configServer line 17) and scans the computer for applications listed in that file.  It will then record any applicable update required into its a data file /usr/local/updateTool/updaterInfo.txt.  
 
 **DEVApplicationUpdateControl.plist**: An example config file.  Xcode is the recommended editor.  This file contains each application to scan for on the local machine.  Acceptable parameters are can be found in (https://github.com/tmhoule/AppUpdates/wiki/Config-PLIST-Fields)
@@ -31,7 +31,7 @@ UpdateToolEA.sh - An extension attribute for Casper that shows if any of the upd
 App Update Tool - the source code for the GUI tool is in a different repository.  AppUpdatesGUI
 
 _______________________________________________________
-###BitBar:
+### BitBar:
 This tool leverages BitBar. (http://getbitbar.com/)  BitBar is not required, but highly recommended.  You should have it installed and configured on workstations before installing the LLUpdateTool.  Note that the BitBar plugins directory should be set in the root library before the client package is installed on client machines, else it won't be seen and AppUpdates will use JamfHelper for notifications.
     defaults write /Library/Preferences/com.matryer.BitBar.plist pluginsDirectory -string "/usr/local/bitbar"
 If you do not have BitBar, the update tool will use Jamf's notify commands.

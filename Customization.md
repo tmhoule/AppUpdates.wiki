@@ -1,0 +1,1 @@
+Currently, only one option for branding.  You can replace /usr/local/Logos/logo.png with your own logo.  While the name cannot change, you can put your company logo in that place.  It will show on JamfHelper messages such as overdue updates.  If you don't have bitbar, it'll show on notifications about what is being installed.
